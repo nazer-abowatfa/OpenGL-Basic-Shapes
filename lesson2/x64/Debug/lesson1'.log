@@ -1,0 +1,10 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Enterprise\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(510,5): warning MSB8028: The intermediate directory (x64\Debug\) contains files shared from another project (lesson1'.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  Triangle.cpp
+  LINK : C:\Users\Nazer\Desktop\lesson1'\x64\Debug\lesson2.exe not found or not built by the last incremental link; performing full link
+Rectangle.obj : error LNK2005: "void __cdecl framebuffer_size_callback(struct GLFWwindow *,int,int)" (?framebuffer_size_callback@@YAXPEAUGLFWwindow@@HH@Z) already defined in Triangle.obj
+Rectangle.obj : error LNK2005: "void __cdecl processInput(struct GLFWwindow *)" (?processInput@@YAXPEAUGLFWwindow@@@Z) already defined in Triangle.obj
+Rectangle.obj : error LNK2005: main already defined in Triangle.obj
+Rectangle.obj : error LNK2005: "char const * const vertexShaderSource" (?vertexShaderSource@@3PEBDEB) already defined in Triangle.obj
+Rectangle.obj : error LNK2005: "char const * const fragmentShaderSource" (?fragmentShaderSource@@3PEBDEB) already defined in Triangle.obj
+LINK : warning LNK4098: defaultlib 'MSVCRT' conflicts with use of other libs; use /NODEFAULTLIB:library
+C:\Users\Nazer\Desktop\lesson1'\x64\Debug\lesson2.exe : fatal error LNK1169: one or more multiply defined symbols found
